@@ -401,12 +401,12 @@ a:hover {
   margin: 0;
 }
 
-.content-section-heading h1,
+.content-section-heading :is(h1, h2),
 .content-section-heading p {
   margin: 0;
 }
 
-.content-section-heading h1 {
+.content-section-heading :is(h1, h2) {
   color: var(--text-primary);
   font-size: 64px;
   font-weight: 400;
@@ -603,6 +603,7 @@ a:hover {
 }
 
 .project-details__video,
+.project-details__thumbnail,
 .project-details__video-placeholder {
   display: block;
   inline-size: 100%;
@@ -613,6 +614,12 @@ a:hover {
 .project-details__video {
   block-size: auto;
   object-fit: contain;
+}
+
+.project-details__thumbnail {
+  block-size: auto;
+  object-fit: cover;
+  border: var(--rule-hairline) solid var(--color-rule);
 }
 
 .project-details__video-placeholder {
@@ -1174,7 +1181,7 @@ a:hover {
     padding: 130px 72px 260px;
   }
 
-  .content-section-heading h1,
+  .content-section-heading :is(h1, h2),
   .accent-section h1 {
     font-size: 52px;
     line-height: 1.2;
@@ -1260,7 +1267,7 @@ a:hover {
     padding: 100px 40px 220px;
   }
 
-  .content-section-heading h1,
+  .content-section-heading :is(h1, h2),
   .accent-section h1 {
     font-size: 46px;
   }
@@ -1450,7 +1457,7 @@ a:hover {
     gap: 14px;
   }
 
-  .content-section-heading h1,
+  .content-section-heading :is(h1, h2),
   .accent-section h1 {
     font-size: 38px;
     line-height: 1.16;
@@ -1590,7 +1597,7 @@ a:hover {
     padding-inline: 16px;
   }
 
-  .content-section-heading h1,
+  .content-section-heading :is(h1, h2),
   .accent-section h1,
   .timeline-item__title {
     font-size: 34px;
@@ -1641,7 +1648,7 @@ a:hover {
    screens retain the original large desktop scale declared above. */
 @media (min-width: 1280px) and (max-width: 2560px) {
   .section-heading h1,
-  .content-section-heading h1,
+  .content-section-heading :is(h1, h2),
   .accent-section h1,
   .timeline-item__title {
     font-size: 52px;

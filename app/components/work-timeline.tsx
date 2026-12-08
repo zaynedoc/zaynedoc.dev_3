@@ -1,22 +1,27 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { TimelineItem } from "../data/work";
 import { ProjectCarousel } from "./project-carousel";
 import { FadeVideo } from "./fade-video";
 
 type WorkTimelineProps = {
+  headingLevel?: 2 | 3;
   initiallyExpanded?: boolean;
   items: TimelineItem[];
   projects?: boolean;
 };
 
 export function WorkTimeline({
+  headingLevel = 2,
   initiallyExpanded = false,
   items,
   projects: areProjects = false,
 }: WorkTimelineProps) {
+  const timelineId = useId();
+  const ItemHeading = headingLevel === 3 ? "h3" : "h2";
   const [expandedItems, setExpandedItems] = useState<Set<string>>(
     () =>
       new Set(
@@ -43,7 +48,7 @@ export function WorkTimeline({
   return (
     <div className="timeline-list">
       {items.map((item, index) => {
-        const detailsId = `timeline-details-${index}`;
+        const detailsId = `${timelineId}-details-${index}`;
         const isExpanded = expandedItems.has(item.title);
         const visibleRoles =
           areProjects && item.details && !isExpanded
@@ -57,7 +62,7 @@ export function WorkTimeline({
             key={item.title}
           >
             <div className="timeline-item__readables">
-              <h2
+              <ItemHeading
                 className={
                   areProjects
                     ? "timeline-item__title timeline-item__title--project"
@@ -80,7 +85,7 @@ export function WorkTimeline({
                 ) : (
                   item.title
                 )}
-              </h2>
+              </ItemHeading>
               <div className="timeline-roles">
                 {visibleRoles.map((role) => (
                   <div className="timeline-role" key={role.label}>
@@ -159,6 +164,15 @@ export function WorkTimeline({
                     playsInline
                     preload="metadata"
                     src={item.details.videoSrc}
+                  />
+                ) : item.details.thumbnail ? (
+                  <Image
+                    alt={item.details.thumbnail.alt}
+                    className="project-details__thumbnail"
+                    height={900}
+                    sizes="(max-width: 900px) 100vw, 60vw"
+                    src={item.details.thumbnail.src}
+                    width={1600}
                   />
                 ) : (
                   <div

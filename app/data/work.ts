@@ -22,6 +22,10 @@ export type TimelineItem = {
       }[];
     };
     description: string;
+    thumbnail?: {
+      alt: string;
+      src: string;
+    };
     videoSrc?: string;
   };
   roles: TimelineRole[];
@@ -119,6 +123,7 @@ export const experience: TimelineItem[] = [
   },
 ];
 
+// /works renders each list in array order. Move entries to reorder them.
 export const projects: TimelineItem[] = [
   {
     title: "Vigil SIEM",
@@ -196,6 +201,101 @@ export const projects: TimelineItem[] = [
     url: "https://github.com/zaynedoc/impacthub",
   },
   {
+    title: "Legacy Portfolio Website",
+    details: {
+      description:
+        "My first portfolio iteration, which was my major intrudoctory learning block towards learning most things Azure when it came to resource groups, SQL, and containers.",
+      videoSrc: "/videos/projects/legacyPortfolio.mp4",
+    },
+    roles: [
+      {
+        label: "My first portfolio website",
+        detail: "ASP.NET Core, Razor Pages, Azure Web Services",
+      },
+    ],
+    url: "https://github.com/zaynedoc/portfolio-archive1",
+  },
+  {
+    title: "Master's Degree of Time",
+    details: {
+      description:
+        "A game I made before my freshman year of UCF; one brick is placed onto a baseplate everyday, until summer of 2030. The end result will be a fully constructed house.",
+      videoSrc: "/videos/projects/robloxGame.mp4",
+    },
+    roles: [
+      {
+        label: "Time capsule game for 2024 to 2030",
+        detail: "Roblox Studio, Lua",
+      },
+    ],
+    url: "https://www.roblox.com/games/17610203181/Masters-Degree-of-Time",
+  },
+];
+
+// EDIT FEATURED PAGES HERE: add/remove entries or move them to change display order.
+// Uses the same TimelineItem fields and WorkTimeline layout as projects above.
+// Update title, roles, details.description, and url here; keep urlExternal: false
+// for pages on this site. Image paths are relative to public/.
+// Replace details.thumbnail.src/alt for static previews, carousel.slides for
+// slideshows, or videoSrc for demos. Display priority: carousel, video, thumbnail.
+export const pages: TimelineItem[] = [
+  {
+    title: "1118",
+    details: {
+      description:
+        "I got bored one day and made a Yume Nikki-inspired walking simulator game, just to try out web-game dev. No mobile support yet. Warning: insufficient mobile compatability.",
+      videoSrc: "/videos/projects/1118.mp4",
+    },
+    roles: [
+      {
+        label: "Yume Nikki-inspired web game",
+        detail: "Next.js, TypeScript, Tailwind CSS",
+      },
+    ],
+    url: "/works/portfolio-v2/1118",
+    urlExternal: false,
+  },
+  {
+    title: "SZG",
+    details: {
+      description:
+        "Super Zayne Galaxy: inspired by Super Mario Galaxy. Warning: insufficient mobile compatability.",
+      // Placeholder preview reusing the existing SZG social image.
+      thumbnail: {
+        alt: "Super Zayne Website logo above a planet with a comet passing by",
+        src: "/og/szg.jpg",
+      },
+    },
+    roles: [
+      {
+        label: "Super Zayne Galaxy",
+        detail: "Next.js, React Three Fiber, Three.js",
+      },
+    ],
+    url: "/works/portfolio-v2/szg",
+    urlExternal: false,
+  },
+  {
+    title: "Library",
+    details: {
+      description:
+        "My physical music collection, with album and track listings, favorites, and listening counts from Windows Media Player Legacy.",
+      // Placeholder preview reusing a collection photo; swap for a page screenshot.
+      thumbnail: {
+        alt: "CD collection displayed on a shelf beside a Gengar plush",
+        src: "/images/library-og.png",
+      },
+    },
+    roles: [
+      {
+        label: "My music collection & listening history",
+        detail: "Next.js, TypeScript, WMPL Wrap",
+      },
+    ],
+    url: "/library",
+    urlExternal: false,
+  },
+  {
     title: "Portfolio v2",
     details: {
       carousel: {
@@ -227,51 +327,5 @@ export const projects: TimelineItem[] = [
     ],
     url: "/works/portfolio-v2",
     urlExternal: false,
-  },
-  {
-    title: "1118",
-    details: {
-      description:
-        "I got bored one day and made a Yume Nikki-inspired walking simulator game, just to try out web-game dev. No mobile support yet.",
-      videoSrc: "/videos/projects/1118.mp4",
-    },
-    roles: [
-      {
-        label: "Yume Nikki-inspired web game",
-        detail: "Next.js, TypeScript, Tailwind CSS",
-      },
-    ],
-    url: "/works/portfolio-v2/1118",
-    urlExternal: false,
-  },
-  {
-    title: "Legacy Portfolio Website",
-    details: {
-      description:
-        "My first portfolio iteration, which was my major intrudoctory learning block towards learning most things Azure when it came to resource groups, SQL, and containers.",
-      videoSrc: "/videos/projects/legacyPortfolio.mp4",
-    },
-    roles: [
-      {
-        label: "My first portfolio website",
-        detail: "ASP.NET Core, Razor Pages, Azure Web Services",
-      },
-    ],
-    url: "https://github.com/zaynedoc/portfolio-archive1",
-  },
-  {
-    title: "Master's Degree of Time",
-    details: {
-      description:
-        "A game I made before my freshman year of UCF; one brick is placed onto a baseplate everyday, until summer of 2030. The end result will be a fully constructed house.",
-      videoSrc: "/videos/projects/robloxGame.mp4",
-    },
-    roles: [
-      {
-        label: "Time capsule game for 2024 to 2030",
-        detail: "Roblox Studio, Lua",
-      },
-    ],
-    url: "https://www.roblox.com/games/17610203181/Masters-Degree-of-Time",
   },
 ];

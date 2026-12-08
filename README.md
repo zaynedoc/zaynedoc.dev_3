@@ -6,6 +6,30 @@
 
 ------
 
+## Edit projects and featured pages
+
+Both sections on `/works` (also reached through `/work`) use the lists in
+[`app/data/work.ts`](app/data/work.ts) and the same `WorkTimeline` component:
+
+- `projects` contains the featured work and team projects.
+- `pages` contains the website pages shown underneath, linked at `/works#pages`.
+- **Reorder** either section by moving whole entries within its array. Display
+  order follows array order; no separate sorting configuration is needed.
+- **Add or edit** an entry's `title`, `roles`, `details.description`, and `url`.
+  Keep titles unique within each list and set `urlExternal: false` for local pages.
+- **Replace a thumbnail** in `details.thumbnail.src` and `details.thumbnail.alt`.
+  Put the image in `public/` and use a path starting with `/`, without `public`.
+  For existing slideshows, edit `details.carousel.slides`; for demos, edit
+  `details.videoSrc`. If more than one is present, the carousel takes priority,
+  then the video, then the thumbnail.
+
+1118 and Portfolio v2 now live in `pages`, keeping their existing video and
+screenshots. SZG temporarily uses `/og/szg.jpg`; Library uses
+`/images/library/library1.jpg`. Those two placeholder previews are marked beside
+their entries so they are easy to swap for dedicated page thumbnails.
+
+------
+
 ## Refresh listening data
 
 ```powershell

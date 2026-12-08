@@ -1,122 +1,122 @@
 {
   "source": {
-    "capturedAtUtc": "2026-11-27T04:05:02.039079+00:00",
+    "capturedAtUtc": "2026-12-08T04:05:02.1160025+00:00",
     "firstSnapshotAtUtc": "2026-09-27T05:00:53.1291278+00:00",
-    "snapshotCount": 68,
+    "snapshotCount": 78,
     "countMode": "first-seen WMP counts plus positive deltas between active snapshots"
   },
   "periods": {
     "week": {
-      "fromUtc": "2026-11-20T04:05:02.039079+00:00",
-      "throughUtc": "2026-11-27T04:05:02.039079+00:00",
-      "listens": 623,
-      "listeningSeconds": 83125,
+      "fromUtc": "2026-12-01T04:05:02.116002+00:00",
+      "throughUtc": "2026-12-08T04:05:02.116002+00:00",
+      "listens": 747,
+      "listeningSeconds": 125855,
       "rankings": {
         "listens": {
           "artists": [
             {
-              "name": "景山将太",
-              "listens": 93,
-              "listeningSeconds": 7608,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
-            },
-            {
-              "name": "足立美奈子",
-              "listens": 62,
-              "listeningSeconds": 3731,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
-            },
-            {
               "name": "Eve",
-              "listens": 40,
-              "listeningSeconds": 9527,
-              "coverSrc": "/images/albums/wmpl-imported/eve_otogi.jpg"
-            },
-            {
-              "name": "一之瀬剛 & 足立美奈子",
-              "listens": 31,
-              "listeningSeconds": 2690,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
+              "listens": 105,
+              "listeningSeconds": 21904,
+              "coverSrc": "/images/albums/wmpl-imported/eve_kaizin.jpg"
             },
             {
               "name": "C418",
-              "listens": 28,
-              "listeningSeconds": 5993,
+              "listens": 99,
+              "listeningSeconds": 20316,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "Joe Hisaishi",
+              "listens": 88,
+              "listeningSeconds": 12772,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
+            },
+            {
+              "name": "岩田恭明",
+              "listens": 62,
+              "listeningSeconds": 14504,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "Toby Fox",
+              "listens": 56,
+              "listeningSeconds": 5202,
+              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
             }
           ],
           "albums": [
             {
-              "name": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
-              "detail": "Game Freak",
-              "listens": 179,
-              "listeningSeconds": 12427,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
+              "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
+              "detail": "Nintendo",
+              "listens": 123,
+              "listeningSeconds": 23717,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
               "name": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
               "detail": "Game Freak",
-              "listens": 158,
-              "listeningSeconds": 13970,
+              "listens": 65,
+              "listeningSeconds": 8240,
               "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
             },
             {
-              "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
-              "detail": "Nintendo",
-              "listens": 53,
-              "listeningSeconds": 8381,
-              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+              "name": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
+              "detail": "Game Freak",
+              "listens": 58,
+              "listeningSeconds": 6746,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
             },
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 22,
-              "listeningSeconds": 5139,
+              "listens": 55,
+              "listeningSeconds": 13722,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
-              "name": "LOST CORNER",
-              "detail": "Kenshi Yonezu",
-              "listens": 13,
-              "listeningSeconds": 2661,
-              "coverSrc": "/images/albums/wmpl-imported/kenshi-yonezu_lost-corner.jpg"
+              "name": "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version",
+              "detail": "Nintendo",
+              "listens": 46,
+              "listeningSeconds": 5127,
+              "coverSrc": "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg"
             }
           ],
           "tracks": [
             {
-              "name": "Master Sword ~ The Deku Tree's Words (マスターソード〜デクの樹の言葉)",
-              "detail": "若井淑",
+              "name": "Hello Goodbye no Housoku (ハローグッバイの法則)",
+              "detail": "ゆりん",
               "listens": 4,
-              "listeningSeconds": 218,
+              "listeningSeconds": 884,
+              "coverSrc": "/images/albums/wmpl-imported/eve_oyasumi.jpg"
+            },
+            {
+              "name": "Moog City 2",
+              "detail": "C418",
+              "listens": 4,
+              "listeningSeconds": 718,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "Tarrey Town (イチカラ村)",
+              "detail": "岩田恭明",
+              "listens": 4,
+              "listeningSeconds": 2356,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "A Path We All Must Walk (いつか来た道)",
-              "detail": "景山将太",
+              "name": "A Huge Tree in the Tsukamori Forest",
+              "detail": "Joe Hisaishi",
               "listens": 3,
-              "listeningSeconds": 248,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
+              "listeningSeconds": 404,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_my-neighbor-totoro-original-soundtrack.jpg"
             },
             {
-              "name": "An Eternal Prison (永遠の檻)",
-              "detail": "景山将太",
+              "name": "Aizoukan no UFO (愛憎感のユーエフオー) (oyasumi Ver.)",
+              "detail": "Eve × ゆりん",
               "listens": 3,
-              "listeningSeconds": 563,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
-            },
-            {
-              "name": "Daybreak - A New Dawn (夜明け 〜新しい朝〜)",
-              "detail": "横田真人",
-              "listens": 3,
-              "listeningSeconds": 168,
-              "coverSrc": "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg"
-            },
-            {
-              "name": "Revali and the Divine Beast (リーバルと神獣)",
-              "detail": "若井淑",
-              "listens": 3,
-              "listeningSeconds": 198,
-              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+              "listeningSeconds": 645,
+              "coverSrc": "/images/albums/wmpl-imported/eve_oyasumi.jpg"
             }
           ]
         },
@@ -124,106 +124,106 @@
           "artists": [
             {
               "name": "Eve",
-              "listens": 40,
-              "listeningSeconds": 9527,
-              "coverSrc": "/images/albums/wmpl-imported/eve_otogi.jpg"
-            },
-            {
-              "name": "景山将太",
-              "listens": 93,
-              "listeningSeconds": 7608,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
+              "listens": 105,
+              "listeningSeconds": 21904,
+              "coverSrc": "/images/albums/wmpl-imported/eve_kaizin.jpg"
             },
             {
               "name": "C418",
-              "listens": 28,
-              "listeningSeconds": 5993,
+              "listens": 99,
+              "listeningSeconds": 20316,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
-              "name": "twenty one pilots",
-              "listens": 21,
-              "listeningSeconds": 5085,
-              "coverSrc": "/images/albums/wmpl-imported/twenty-one-pilots_trench.jpeg"
+              "name": "岩田恭明",
+              "listens": 62,
+              "listeningSeconds": 14504,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "稲葉曇",
-              "listens": 23,
-              "listeningSeconds": 4765,
-              "coverSrc": "/images/albums/wmpl-imported/inabakumori_anticyclone.jpg"
+              "name": "Joe Hisaishi",
+              "listens": 88,
+              "listeningSeconds": 12772,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
+            },
+            {
+              "name": "Toby Fox",
+              "listens": 56,
+              "listeningSeconds": 5202,
+              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
             }
           ],
           "albums": [
             {
-              "name": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
-              "detail": "Game Freak",
-              "listens": 158,
-              "listeningSeconds": 13970,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
-            },
-            {
-              "name": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
-              "detail": "Game Freak",
-              "listens": 179,
-              "listeningSeconds": 12427,
-              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
-            },
-            {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 53,
-              "listeningSeconds": 8381,
+              "listens": 123,
+              "listeningSeconds": 23717,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 22,
-              "listeningSeconds": 5139,
+              "listens": 55,
+              "listeningSeconds": 13722,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
-              "name": "おとぎ",
+              "name": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
+              "detail": "Game Freak",
+              "listens": 65,
+              "listeningSeconds": 8240,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
+            },
+            {
+              "name": "廻人",
               "detail": "Eve",
-              "listens": 11,
-              "listeningSeconds": 2867,
-              "coverSrc": "/images/albums/wmpl-imported/eve_otogi.jpg"
+              "listens": 42,
+              "listeningSeconds": 6884,
+              "coverSrc": "/images/albums/wmpl-imported/eve_kaizin.jpg"
+            },
+            {
+              "name": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
+              "detail": "Game Freak",
+              "listens": 58,
+              "listeningSeconds": 6746,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
             }
           ],
           "tracks": [
             {
-              "name": "Saturn (サターン)",
-              "detail": "Zutomayo",
-              "listens": 3,
-              "listeningSeconds": 748,
-              "coverSrc": "/images/albums/wmpl-imported/zutomayo_hisohiso-banashi.jpg"
-            },
-            {
-              "name": "Divine Beast Vah Naboris (Exploration) (神獣 ヴァ・ナボリス(探索))",
+              "name": "Tarrey Town (イチカラ村)",
               "detail": "岩田恭明",
-              "listens": 2,
-              "listeningSeconds": 727,
+              "listens": 4,
+              "listeningSeconds": 2356,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "Chlorine",
-              "detail": "twenty one pilots",
-              "listens": 2,
-              "listeningSeconds": 647,
-              "coverSrc": "/images/albums/wmpl-imported/twenty-one-pilots_trench.jpeg"
-            },
-            {
-              "name": "Sakasama Girl Feeling (さかさま少女感)",
-              "detail": "稲葉曇",
-              "listens": 3,
-              "listeningSeconds": 618,
-              "coverSrc": "/images/albums/wmpl-imported/inabakumori_anticyclone.jpg"
-            },
-            {
-              "name": "Tarrey Town (イチカラ村)",
+              "name": "Divine Beast Vah Medoh (Exploration) (神獣 ヴァ・メドー(探索))",
               "detail": "岩田恭明",
-              "listens": 1,
-              "listeningSeconds": 589,
+              "listens": 3,
+              "listeningSeconds": 1293,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "Alpha",
+              "detail": "C418",
+              "listens": 2,
+              "listeningSeconds": 1203,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "Staff Roll (スタッフロール)",
+              "detail": "片岡真央, 岩田恭明 & 若井淑",
+              "listens": 2,
+              "listeningSeconds": 1168,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "Rito Village (Kass and Five Sisters ver.) (リトの村(カッシーワと五姉妹ver.))",
+              "detail": "岩田恭明",
+              "listens": 3,
+              "listeningSeconds": 1034,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             }
           ]
@@ -231,41 +231,41 @@
       }
     },
     "month": {
-      "fromUtc": "2026-10-27T04:05:02.039079+00:00",
-      "throughUtc": "2026-11-27T04:05:02.039079+00:00",
-      "listens": 4753,
-      "listeningSeconds": 771924,
+      "fromUtc": "2026-11-07T04:05:02.116002+00:00",
+      "throughUtc": "2026-12-08T04:05:02.116002+00:00",
+      "listens": 3830,
+      "listeningSeconds": 592669,
       "rankings": {
         "listens": {
           "artists": [
             {
-              "name": "C418",
-              "listens": 1205,
-              "listeningSeconds": 249971,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
-              "name": "Eve",
-              "listens": 540,
-              "listeningSeconds": 119691,
-              "coverSrc": "/images/albums/wmpl-imported/eve_otogi.jpg"
-            },
-            {
-              "name": "Toby Fox",
-              "listens": 487,
-              "listeningSeconds": 38268,
-              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
-            },
-            {
               "name": "Joe Hisaishi",
-              "listens": 439,
-              "listeningSeconds": 64086,
+              "listens": 527,
+              "listeningSeconds": 76859,
               "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
             },
             {
+              "name": "Eve",
+              "listens": 441,
+              "listeningSeconds": 96284,
+              "coverSrc": "/images/albums/wmpl-imported/eve_kaizin.jpg"
+            },
+            {
               "name": "岩田恭明",
-              "listens": 362,
-              "listeningSeconds": 56422,
+              "listens": 424,
+              "listeningSeconds": 70926,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "C418",
+              "listens": 338,
+              "listeningSeconds": 69114,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "片岡真央",
+              "listens": 274,
+              "listeningSeconds": 29316,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             }
           ],
@@ -273,182 +273,182 @@
             {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
-            },
-            {
-              "name": "Minecraft Volume Beta",
-              "detail": "C418",
-              "listens": 626,
-              "listeningSeconds": 162021,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
-              "name": "Minecraft - Volume Alpha",
-              "detail": "C418",
-              "listens": 579,
-              "listeningSeconds": 87950,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
-            },
-            {
-              "name": "UNDERTALE",
-              "detail": "Toby Fox",
-              "listens": 294,
-              "listeningSeconds": 25187,
-              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
             },
             {
               "name": "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version",
               "detail": "Nintendo",
-              "listens": 286,
-              "listeningSeconds": 29038,
+              "listens": 332,
+              "listeningSeconds": 34165,
               "coverSrc": "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg"
+            },
+            {
+              "name": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
+              "detail": "Game Freak",
+              "listens": 263,
+              "listeningSeconds": 24908,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
+            },
+            {
+              "name": "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)",
+              "detail": "Game Freak",
+              "listens": 237,
+              "listeningSeconds": 19173,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-x-_-y-super-music-collection.jpg"
+            },
+            {
+              "name": "Minecraft Volume Beta",
+              "detail": "C418",
+              "listens": 179,
+              "listeningSeconds": 45088,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             }
           ],
           "tracks": [
             {
-              "name": "Clark",
-              "detail": "C418",
-              "listens": 43,
-              "listeningSeconds": 8224,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "name": "A Haunted House!",
+              "detail": "Joe Hisaishi",
+              "listens": 19,
+              "listeningSeconds": 1583,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_my-neighbor-totoro-original-soundtrack.jpg"
             },
             {
-              "name": "Cat",
-              "detail": "C418",
-              "listens": 33,
-              "listeningSeconds": 6131,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "name": "The Girl Who Fell From the Sky",
+              "detail": "Joe Hisaishi",
+              "listens": 16,
+              "listeningSeconds": 2359,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_laputa-castle-in-the-sky-soundtrack-the-mystery-of-the-levitation-stone.jpg"
             },
             {
-              "name": "Danny",
-              "detail": "C418",
-              "listens": 30,
-              "listeningSeconds": 7615,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "name": "Cat Bus",
+              "detail": "Joe Hisaishi",
+              "listens": 15,
+              "listeningSeconds": 1966,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_my-neighbor-totoro-original-soundtrack.jpg"
             },
             {
-              "name": "Dreiton",
-              "detail": "C418",
-              "listens": 30,
-              "listeningSeconds": 14874,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+              "name": "Discouraged Pazu",
+              "detail": "Joe Hisaishi",
+              "listens": 15,
+              "listeningSeconds": 1597,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_laputa-castle-in-the-sky-soundtrack-the-mystery-of-the-levitation-stone.jpg"
             },
             {
-              "name": "Droopy Likes Ricochet",
-              "detail": "C418",
-              "listens": 30,
-              "listeningSeconds": 2879,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "name": "Jeff",
+              "detail": "Joe Hisaishi",
+              "listens": 15,
+              "listeningSeconds": 2251,
+              "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
             }
           ]
         },
         "listeningSeconds": {
           "artists": [
             {
-              "name": "C418",
-              "listens": 1205,
-              "listeningSeconds": 249971,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
               "name": "Eve",
-              "listens": 540,
-              "listeningSeconds": 119691,
-              "coverSrc": "/images/albums/wmpl-imported/eve_otogi.jpg"
+              "listens": 441,
+              "listeningSeconds": 96284,
+              "coverSrc": "/images/albums/wmpl-imported/eve_kaizin.jpg"
             },
             {
               "name": "Joe Hisaishi",
-              "listens": 439,
-              "listeningSeconds": 64086,
+              "listens": 527,
+              "listeningSeconds": 76859,
               "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
             },
             {
               "name": "岩田恭明",
-              "listens": 362,
-              "listeningSeconds": 56422,
+              "listens": 424,
+              "listeningSeconds": 70926,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "Toby Fox",
-              "listens": 487,
-              "listeningSeconds": 38268,
-              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
+              "name": "C418",
+              "listens": 338,
+              "listeningSeconds": 69114,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "片岡真央",
+              "listens": 274,
+              "listeningSeconds": 29316,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             }
           ],
           "albums": [
             {
-              "name": "Minecraft Volume Beta",
-              "detail": "C418",
-              "listens": 626,
-              "listeningSeconds": 162021,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "Minecraft - Volume Alpha",
+              "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 579,
-              "listeningSeconds": 87950,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "listens": 179,
+              "listeningSeconds": 45088,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version",
               "detail": "Nintendo",
-              "listens": 286,
-              "listeningSeconds": 29038,
+              "listens": 332,
+              "listeningSeconds": 34165,
               "coverSrc": "/images/albums/wmpl-imported/super-mario-orchestra_super-mario-galaxy.jpg"
             },
             {
-              "name": "UNDERTALE",
-              "detail": "Toby Fox",
-              "listens": 294,
-              "listeningSeconds": 25187,
-              "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
+              "name": "Nintendo 3DS Pokémon Omega Ruby & Alpha Sapphire Super Music Complete (ニンテンドー3DS ポケモン オメガルビー・アルファサファイア スーパーミュージックコンプリート)",
+              "detail": "Game Freak",
+              "listens": 263,
+              "listeningSeconds": 24908,
+              "coverSrc": "/images/albums/wmpl-imported/game-freak_pokemon-omega-ruby-_-alpha-sapphire.jpg"
+            },
+            {
+              "name": "Minecraft - Volume Alpha",
+              "detail": "C418",
+              "listens": 159,
+              "listeningSeconds": 24026,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             }
           ],
           "tracks": [
             {
-              "name": "Alpha",
-              "detail": "C418",
-              "listens": 25,
-              "listeningSeconds": 15039,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+              "name": "Tarrey Town (イチカラ村)",
+              "detail": "岩田恭明",
+              "listens": 9,
+              "listeningSeconds": 5302,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
               "name": "Dreiton",
               "detail": "C418",
-              "listens": 30,
-              "listeningSeconds": 14874,
+              "listens": 10,
+              "listeningSeconds": 4958,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
-              "name": "Taswell",
-              "detail": "C418",
-              "listens": 26,
-              "listeningSeconds": 13382,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+              "name": "Staff Roll (スタッフロール)",
+              "detail": "片岡真央, 岩田恭明 & 若井淑",
+              "listens": 8,
+              "listeningSeconds": 4671,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "Blind Spots",
-              "detail": "C418",
-              "listens": 25,
-              "listeningSeconds": 8292,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+              "name": "Divine Beast Vah Naboris (Exploration) (神獣 ヴァ・ナボリス(探索))",
+              "detail": "岩田恭明",
+              "listens": 12,
+              "listeningSeconds": 4364,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
-              "name": "Clark",
-              "detail": "C418",
-              "listens": 43,
-              "listeningSeconds": 8224,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
+              "name": "Gerudo Town (ゲルドの街)",
+              "detail": "岩田恭明",
+              "listens": 9,
+              "listeningSeconds": 3879,
+              "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             }
           ]
         }
@@ -456,40 +456,40 @@
     },
     "year": {
       "fromUtc": "2026-09-27T05:00:53.129127+00:00",
-      "throughUtc": "2026-11-27T04:05:02.039079+00:00",
-      "listens": 8610,
-      "listeningSeconds": 1657130,
+      "throughUtc": "2026-12-08T04:05:02.116002+00:00",
+      "listens": 9570,
+      "listeningSeconds": 1830028,
       "rankings": {
         "listens": {
           "artists": [
             {
               "name": "Eve",
-              "listens": 1936,
-              "listeningSeconds": 430151,
+              "listens": 2139,
+              "listeningSeconds": 473472,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             },
             {
               "name": "C418",
-              "listens": 1652,
-              "listeningSeconds": 343939,
+              "listens": 1751,
+              "listeningSeconds": 364256,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Toby Fox",
-              "listens": 487,
-              "listeningSeconds": 38268,
+              "listens": 543,
+              "listeningSeconds": 43470,
               "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
             },
             {
               "name": "Joe Hisaishi",
-              "listens": 439,
-              "listeningSeconds": 64086,
+              "listens": 527,
+              "listeningSeconds": 76859,
               "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
             },
             {
               "name": "稲葉曇",
-              "listens": 416,
-              "listeningSeconds": 86578,
+              "listens": 464,
+              "listeningSeconds": 96474,
               "coverSrc": "/images/albums/wmpl-imported/inabakumori_weather-station.jpg"
             }
           ],
@@ -497,36 +497,36 @@
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 864,
-              "listeningSeconds": 224832,
+              "listens": 919,
+              "listeningSeconds": 238554,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
-              "name": "Minecraft - Volume Alpha",
-              "detail": "C418",
-              "listens": 788,
-              "listeningSeconds": 119107,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "Minecraft - Volume Alpha",
+              "detail": "C418",
+              "listens": 832,
+              "listeningSeconds": 125701,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "蒼",
               "detail": "Eve × Sou",
-              "listens": 656,
-              "listeningSeconds": 148280,
+              "listens": 688,
+              "listeningSeconds": 155336,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "OFFICIAL NUMBER",
               "detail": "Eve",
-              "listens": 437,
-              "listeningSeconds": 96626,
+              "listens": 454,
+              "listeningSeconds": 100425,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             }
           ],
@@ -534,36 +534,36 @@
             {
               "name": "Clark",
               "detail": "C418",
-              "listens": 57,
-              "listeningSeconds": 10901,
+              "listens": 59,
+              "listeningSeconds": 11284,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "Imperial Girl (帝国少女)",
               "detail": "Sou",
-              "listens": 56,
-              "listeningSeconds": 14275,
+              "listens": 58,
+              "listeningSeconds": 14785,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
-              "name": "tig‐hug",
+              "name": "Nonsense Bungaku (ナンセンス文学)",
               "detail": "Sou",
-              "listens": 54,
-              "listeningSeconds": 13642,
+              "listens": 56,
+              "listeningSeconds": 11533,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Hakushi no Haru (はくしの春)",
               "detail": "Sou",
-              "listens": 53,
-              "listeningSeconds": 14424,
+              "listens": 55,
+              "listeningSeconds": 14968,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
-              "name": "Dr.",
-              "detail": "Eve",
-              "listens": 52,
-              "listeningSeconds": 12256,
+              "name": "tig‐hug",
+              "detail": "Sou",
+              "listens": 55,
+              "listeningSeconds": 13894,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             }
           ]
@@ -572,15 +572,21 @@
           "artists": [
             {
               "name": "Eve",
-              "listens": 1936,
-              "listeningSeconds": 430151,
+              "listens": 2139,
+              "listeningSeconds": 473472,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             },
             {
               "name": "C418",
-              "listens": 1652,
-              "listeningSeconds": 343939,
+              "listens": 1751,
+              "listeningSeconds": 364256,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "Ado",
+              "listens": 453,
+              "listeningSeconds": 99791,
+              "coverSrc": "/images/albums/wmpl-imported/ado_kyogen.jpg"
             },
             {
               "name": "xi",
@@ -589,15 +595,9 @@
               "coverSrc": "/images/albums/wmpl-imported/xi_parousia.jpg"
             },
             {
-              "name": "Ado",
-              "listens": 399,
-              "listeningSeconds": 88160,
-              "coverSrc": "/images/albums/wmpl-imported/ado_kyogen.jpg"
-            },
-            {
               "name": "稲葉曇",
-              "listens": 416,
-              "listeningSeconds": 86578,
+              "listens": 464,
+              "listeningSeconds": 96474,
               "coverSrc": "/images/albums/wmpl-imported/inabakumori_weather-station.jpg"
             }
           ],
@@ -605,36 +605,36 @@
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 864,
-              "listeningSeconds": 224832,
+              "listens": 919,
+              "listeningSeconds": 238554,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "蒼",
               "detail": "Eve × Sou",
-              "listens": 656,
-              "listeningSeconds": 148280,
+              "listens": 688,
+              "listeningSeconds": 155336,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Minecraft - Volume Alpha",
               "detail": "C418",
-              "listens": 788,
-              "listeningSeconds": 119107,
+              "listens": 832,
+              "listeningSeconds": 125701,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
               "name": "OFFICIAL NUMBER",
               "detail": "Eve",
-              "listens": 437,
-              "listeningSeconds": 96626,
+              "listens": 454,
+              "listeningSeconds": 100425,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             }
           ],
@@ -642,36 +642,36 @@
             {
               "name": "Alpha",
               "detail": "C418",
-              "listens": 34,
-              "listeningSeconds": 20454,
+              "listens": 36,
+              "listeningSeconds": 21657,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Dreiton",
               "detail": "C418",
-              "listens": 40,
-              "listeningSeconds": 19833,
+              "listens": 42,
+              "listeningSeconds": 20824,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Taswell",
               "detail": "C418",
-              "listens": 36,
-              "listeningSeconds": 18529,
+              "listens": 38,
+              "listeningSeconds": 19558,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Hakushi no Haru (はくしの春)",
               "detail": "Sou",
-              "listens": 53,
-              "listeningSeconds": 14424,
+              "listens": 55,
+              "listeningSeconds": 14968,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Imperial Girl (帝国少女)",
               "detail": "Sou",
-              "listens": 56,
-              "listeningSeconds": 14275,
+              "listens": 58,
+              "listeningSeconds": 14785,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             }
           ]
@@ -680,40 +680,40 @@
     },
     "all": {
       "fromUtc": "2026-09-27T05:00:53.129127+00:00",
-      "throughUtc": "2026-11-27T04:05:02.039079+00:00",
-      "listens": 8610,
-      "listeningSeconds": 1657130,
+      "throughUtc": "2026-12-08T04:05:02.116002+00:00",
+      "listens": 9570,
+      "listeningSeconds": 1830028,
       "rankings": {
         "listens": {
           "artists": [
             {
               "name": "Eve",
-              "listens": 1936,
-              "listeningSeconds": 430151,
+              "listens": 2139,
+              "listeningSeconds": 473472,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             },
             {
               "name": "C418",
-              "listens": 1652,
-              "listeningSeconds": 343939,
+              "listens": 1751,
+              "listeningSeconds": 364256,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Toby Fox",
-              "listens": 487,
-              "listeningSeconds": 38268,
+              "listens": 543,
+              "listeningSeconds": 43470,
               "coverSrc": "/images/albums/wmpl-imported/toby-fox_undertale.jpg"
             },
             {
               "name": "Joe Hisaishi",
-              "listens": 439,
-              "listeningSeconds": 64086,
+              "listens": 527,
+              "listeningSeconds": 76859,
               "coverSrc": "/images/albums/wmpl-imported/joe-hisaishi_kikis-delivery-service-soundtrack.jpg"
             },
             {
               "name": "稲葉曇",
-              "listens": 416,
-              "listeningSeconds": 86578,
+              "listens": 464,
+              "listeningSeconds": 96474,
               "coverSrc": "/images/albums/wmpl-imported/inabakumori_weather-station.jpg"
             }
           ],
@@ -721,36 +721,36 @@
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 864,
-              "listeningSeconds": 224832,
+              "listens": 919,
+              "listeningSeconds": 238554,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
-            },
-            {
-              "name": "Minecraft - Volume Alpha",
-              "detail": "C418",
-              "listens": 788,
-              "listeningSeconds": 119107,
-              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
+            },
+            {
+              "name": "Minecraft - Volume Alpha",
+              "detail": "C418",
+              "listens": 832,
+              "listeningSeconds": 125701,
+              "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "蒼",
               "detail": "Eve × Sou",
-              "listens": 656,
-              "listeningSeconds": 148280,
+              "listens": 688,
+              "listeningSeconds": 155336,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "OFFICIAL NUMBER",
               "detail": "Eve",
-              "listens": 437,
-              "listeningSeconds": 96626,
+              "listens": 454,
+              "listeningSeconds": 100425,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             }
           ],
@@ -758,36 +758,36 @@
             {
               "name": "Clark",
               "detail": "C418",
-              "listens": 57,
-              "listeningSeconds": 10901,
+              "listens": 59,
+              "listeningSeconds": 11284,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "Imperial Girl (帝国少女)",
               "detail": "Sou",
-              "listens": 56,
-              "listeningSeconds": 14275,
+              "listens": 58,
+              "listeningSeconds": 14785,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
-              "name": "tig‐hug",
+              "name": "Nonsense Bungaku (ナンセンス文学)",
               "detail": "Sou",
-              "listens": 54,
-              "listeningSeconds": 13642,
+              "listens": 56,
+              "listeningSeconds": 11533,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Hakushi no Haru (はくしの春)",
               "detail": "Sou",
-              "listens": 53,
-              "listeningSeconds": 14424,
+              "listens": 55,
+              "listeningSeconds": 14968,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
-              "name": "Dr.",
-              "detail": "Eve",
-              "listens": 52,
-              "listeningSeconds": 12256,
+              "name": "tig‐hug",
+              "detail": "Sou",
+              "listens": 55,
+              "listeningSeconds": 13894,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             }
           ]
@@ -796,15 +796,21 @@
           "artists": [
             {
               "name": "Eve",
-              "listens": 1936,
-              "listeningSeconds": 430151,
+              "listens": 2139,
+              "listeningSeconds": 473472,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             },
             {
               "name": "C418",
-              "listens": 1652,
-              "listeningSeconds": 343939,
+              "listens": 1751,
+              "listeningSeconds": 364256,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
+            },
+            {
+              "name": "Ado",
+              "listens": 453,
+              "listeningSeconds": 99791,
+              "coverSrc": "/images/albums/wmpl-imported/ado_kyogen.jpg"
             },
             {
               "name": "xi",
@@ -813,15 +819,9 @@
               "coverSrc": "/images/albums/wmpl-imported/xi_parousia.jpg"
             },
             {
-              "name": "Ado",
-              "listens": 399,
-              "listeningSeconds": 88160,
-              "coverSrc": "/images/albums/wmpl-imported/ado_kyogen.jpg"
-            },
-            {
               "name": "稲葉曇",
-              "listens": 416,
-              "listeningSeconds": 86578,
+              "listens": 464,
+              "listeningSeconds": 96474,
               "coverSrc": "/images/albums/wmpl-imported/inabakumori_weather-station.jpg"
             }
           ],
@@ -829,36 +829,36 @@
             {
               "name": "Minecraft Volume Beta",
               "detail": "C418",
-              "listens": 864,
-              "listeningSeconds": 224832,
+              "listens": 919,
+              "listeningSeconds": 238554,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "蒼",
               "detail": "Eve × Sou",
-              "listens": 656,
-              "listeningSeconds": 148280,
+              "listens": 688,
+              "listeningSeconds": 155336,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Minecraft - Volume Alpha",
               "detail": "C418",
-              "listens": 788,
-              "listeningSeconds": 119107,
+              "listens": 832,
+              "listeningSeconds": 125701,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-alpha.jpg"
             },
             {
               "name": "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)",
               "detail": "Nintendo",
-              "listens": 770,
-              "listeningSeconds": 99228,
+              "listens": 893,
+              "listeningSeconds": 122946,
               "coverSrc": "/images/albums/wmpl-imported/nintendo_zelda-botw-ost.jpg"
             },
             {
               "name": "OFFICIAL NUMBER",
               "detail": "Eve",
-              "listens": 437,
-              "listeningSeconds": 96626,
+              "listens": 454,
+              "listeningSeconds": 100425,
               "coverSrc": "/images/albums/wmpl-imported/eve_official-number.jpg"
             }
           ],
@@ -866,36 +866,36 @@
             {
               "name": "Alpha",
               "detail": "C418",
-              "listens": 34,
-              "listeningSeconds": 20454,
+              "listens": 36,
+              "listeningSeconds": 21657,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Dreiton",
               "detail": "C418",
-              "listens": 40,
-              "listeningSeconds": 19833,
+              "listens": 42,
+              "listeningSeconds": 20824,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Taswell",
               "detail": "C418",
-              "listens": 36,
-              "listeningSeconds": 18529,
+              "listens": 38,
+              "listeningSeconds": 19558,
               "coverSrc": "/images/albums/wmpl-imported/c418_minecraft-volume-beta.jpg"
             },
             {
               "name": "Hakushi no Haru (はくしの春)",
               "detail": "Sou",
-              "listens": 53,
-              "listeningSeconds": 14424,
+              "listens": 55,
+              "listeningSeconds": 14968,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             },
             {
               "name": "Imperial Girl (帝国少女)",
               "detail": "Sou",
-              "listens": 56,
-              "listeningSeconds": 14275,
+              "listens": 58,
+              "listeningSeconds": 14785,
               "coverSrc": "/images/albums/wmpl-imported/eve-x-sou_ao.jpg"
             }
           ]

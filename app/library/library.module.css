@@ -151,6 +151,12 @@
 .gridCover { display: block; flex: 0 0 86px; width: 86px; height: 86px; border: 1px solid #5f6872; box-shadow: 1px 2px 2px #a4adba; object-fit: cover; }
 .albumInfo { display: flex; flex: 1; flex-direction: column; align-self: center; min-width: 0; line-height: 16px; }
 .albumName { overflow: hidden; color: #0c0c0c; text-overflow: ellipsis; white-space: nowrap; }
+.favoriteTitle, .mobileFavoriteTitle { display: flex; align-items: center; min-width: 0; gap: 4px; }
+.favoriteTitle { overflow: hidden; }
+.favoriteTitle > .albumName, .favoriteTitle > .previewTitle { min-width: 0; }
+.favoriteMark { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 11px; width: 11px; height: 11px; color: #5f9ec9; vertical-align: middle; }
+.favoriteMark svg { display: block; width: 11px; height: 11px; }
+.mobileFavoriteTitle strong { min-width: 0; }
 .albumMuted { overflow: hidden; color: #71809c; text-overflow: ellipsis; white-space: nowrap; }
 
 .groupTitle { display: flex; align-items: center; gap: 4px; min-width: 0; height: 16px; margin: 0 9px 6px 5px; color: #194478; line-height: 16px; }

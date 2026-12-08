@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState, type KeyboardEvent } from "react";
 import { focusGridButton } from "./keyboard-navigation";
+import { FavoriteMark } from "./favorite-mark";
 import type { Album, Track } from "./library-view";
 import styles from "./library.module.css";
 
@@ -72,11 +73,11 @@ export function ArtistView({ artists, selectedArtist, onSelectArtist, onShowArti
       const tracks = [...album.tracks].sort(trackSort);
       const activeTrack = selectedTrack && album.tracks.includes(selectedTrack) ? selectedTrack : null;
       return <section className={styles.artistMobileAlbum} key={album.album} aria-label={album.album}>
-        <div className={styles.groupTitle}><span>{album.album}</span></div>
+        <div className={styles.groupTitle}><span>{album.album}</span>{album.favorite && <FavoriteMark />}</div>
         <div className={styles.mobileAlbumSummary}>
           <Image alt={album.coverAlt ?? `${album.album} album cover`} src={album.coverSrc ?? "/images/albums/wmp_empty.png"} width={96} height={96} unoptimized />
           <div className={styles.mobileAlbumText}>
-            <strong>{album.album}</strong><span>{album.artist}</span>
+            <span className={styles.mobileFavoriteTitle}><strong>{album.album}</strong>{album.favorite && <FavoriteMark />}</span><span>{album.artist}</span>
             <span>Catalog {album.catalogNumbers && album.catalogNumbers.length > 1 ? "Nos." : "No."}:</span>
             {(album.catalogNumbers?.length ? album.catalogNumbers : ["Unknown"]).map((number) => <span key={number}>{number}</span>)}
           </div>

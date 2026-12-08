@@ -5,6 +5,8 @@ export type AlbumOverride = {
   visibility?: AlbumVisibility;
   /** Feature this album among the six covers on the /library overview. */
   overviewFeatured?: boolean;
+  /** Mark this album as a favorite in the /library navigation and collection. */
+  favorite?: boolean;
   /** Optional note shown only in this album's /library detail view. */
   notes?: string;
   /**
@@ -39,15 +41,15 @@ export const albumSettings: AlbumSettings = {
   albums: {
     // Edit values inside each entry; data:listening adds and sorts album titles.
     // Set overviewFeatured on up to six albums. Empty slots use alphabetical albums.
+    // Set favorite: true on an album to show its star; omitted entries default to false.
     // BEGIN SORTED ALBUM SETTINGS
 
     "Agartha": {
 
     },
 
-    "Ao": {
-      overviewFeatured: true,
-      favoriteTrackTitle: "TEIKOKU SHOUJO"
+    "Ao": { // old data copy of 蒼 (further down)
+      visibility: "hide",
     },
 
     "Blurryface": {
@@ -55,7 +57,8 @@ export const albumSettings: AlbumSettings = {
     },
 
     "Christmas": {
-      visibility: "hide"
+      visibility: "hide",
+      notes: "Like a true Filipino, I love my Christmas music"
     },
 
     "COLORFUL": {
@@ -71,7 +74,8 @@ export const albumSettings: AlbumSettings = {
     },
 
     "House of Balloons": {
-      visibility: "hide"
+      visibility: "hide",
+      favorite: true,
     },
 
     "IGOR": {
@@ -90,6 +94,7 @@ export const albumSettings: AlbumSettings = {
 
     "Minecraft Volume Beta": {
       favoriteTrackTitle: "Dreiton",
+      favorite: true,
       notes: "Man I love Dreiton, I can't describe how unearthly that track is.\n\nI give this album a solid 9.8/10, though I feel as if much of that rating comes from nostalgia bias.\n\n"
     },
 
@@ -106,12 +111,21 @@ export const albumSettings: AlbumSettings = {
     },
 
     "OFFICIAL NUMBER": {
-      favoriteTrackTitle: "Perfect seimei (パーフェクト生命)"
+      favoriteTrackTitle: "Perfect seimei (パーフェクト生命)",
+      favorite: true,
+      notes: "The oldest CD album in my collection; I've owned a copy since mid-2023. Amzaing album, no skips if you like jpop/rock/utaite\n\n"
+    },
+
+    "oyasumi": {
+      overviewFeatured: true,
+      favorite: true,
+      notes: "This album is lowk ball knowledge for Eve fans. I went through a lot of trouble trying to find a copy because this album was a Doujin release lol\n\nFavorite tracks: Zzz, Oyasumi\n\n"
     },
 
     "Parousia": {
       overviewFeatured: true,
       favoriteTrackTitle: "Ascension to Heaven",
+      favorite: true,
       notes: "I'm not the biggest proponent of EDM, but this album is just somethin else bro, a mix of piano and insane dubstep is something unheard of, especially for 2011. Unfortunately, the version I have is the 2015 re-release of this album, but still incredibly happy that I bought this for only $15 on Suruga-ya when people scalp this album for over >$100 on Ebay lol.\n\nFavorites from this album are 'Ascension to Heaven,' 'Parousia,' and 'Freedom Dive.' I actually stemmed my online pseudonym from 2017 from this album. About 9.6/10, I like jazz.\n\n"
     },
 
@@ -119,7 +133,10 @@ export const albumSettings: AlbumSettings = {
       favoriteTrackTitle: "slow dive"
     },
 
-    "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)": {},
+    "Pokémon X & Pokémon Y: Super Music Collection (ニンテンドー3DS ポケモンX・Y スーパーミュージックコレクション)": {
+      favorite: true,
+      notes: "Pokemon X was my first ever Pokemon game. I recall going to a Gamestop in 2013 with my father and sister late into the evening with our 3DSes to pick up a copy. I've long since lost that original cartridge, but I will never forget the soundtrack\n\nFavorite tracks: Vaniville Town, Battle! (Mewtwo)\n\n"
+    },
 
     "Porco Rosso Soundtrack": {
 
@@ -130,7 +147,7 @@ export const albumSettings: AlbumSettings = {
     },
 
     "Round Robin": {
-      favoriteTrackTitle: "Hantaishasen (反対車線)"
+      favoriteTrackTitle: "Hantaishasen (反対車線)",
     },
 
     "SHUFFLE": {},
@@ -147,7 +164,12 @@ export const albumSettings: AlbumSettings = {
       visibility: "hide"
     },
 
-    "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version": {},
+    "SUNRISE": {},
+
+    "SUPER MARIO GALAXY ORIGINAL SOUND TRACK Platinum Version": {
+      favorite: true,
+      notes: "Of all the games I've played throughout my life, I recall playing Super Mario Galaxy the earliest. The soundtrack sounds like something straight out of a Disney movie\n\nFavorite tracks: Rosalina in the Observatory 1/2/3, Space Junk Galaxy, Gateway Galaxy\n\n"
+    },
 
     "The Chaos Chapter: FIGHT OR ESCAPE": {
       favoriteTrackTitle: "Frost"
@@ -155,6 +177,7 @@ export const albumSettings: AlbumSettings = {
 
     "The Legend of Zelda Breath of the Wild Original Soundtrack (ゼルダの伝説 ブレス オブ ザ ワイルド オリジナルサウンドトラック)": {
       overviewFeatured: true,
+      favorite: true,
       notes: "This has consistently been one of my favorite games of all time, if we exclude Geometry Dash lol. I fully believe that the soundtrack plays a huge role in this game, along with much of the game's sound design. Genuinely a modern-day masterpiece.\n\nI give a personal rating of about 9.6/10. Favorite track: prolly Zora's Domain. I used to listen to many of the town theme songs back in high school as background noise.\n\n",
     },
 
@@ -164,7 +187,7 @@ export const albumSettings: AlbumSettings = {
     },
 
     "THE WORLD EP. FIN: WILL": {
-      favoriteTrackTitle: "미친 폼 (Crazy Form)"
+      favoriteTrackTitle: "Crazy Form (미친 폼 (Crazy Form))"
     },
 
     "Trench": {
@@ -173,9 +196,13 @@ export const albumSettings: AlbumSettings = {
 
     "Under Blue": {},
 
-    "UNDERTALE": {},
+    "UNDERTALE": {
+      favorite: true,
+      notes: "Iconic indie game, I've been a huge fan of the soundtrack ever since fourth grade, which was about 2015 for me lol\n\nFavorite: Home\n\n"
+    },
 
     "Vessel": {
+      favorite: true,
       favoriteTrackTitle: "Ode to Sleep"
     },
 
@@ -195,7 +222,7 @@ export const albumSettings: AlbumSettings = {
     "おとぎ": {},
 
     "アンチサイクロン": {
-      overviewFeatured: true,
+      favorite: true,
       notes: "Of all the albums in my collection, this one definitely cost the most when buying second-hand, even from Suruga-ya. I can see why though, inabakumori's debut album plus really good song selection.\n\nFavorite tracks include 'Secret Music', 'Lost Umbrella,' and 'Pascal Beats.' Definitely nostalgia bias since I listened to this album a lot in highschool, but a solid 9.2/10.\n\nFun fact: I got this album into my collection exactly 6 years after the initial release date, 11/17/2019 > 11/17/2026\n\n"
     },
 
@@ -221,6 +248,8 @@ export const albumSettings: AlbumSettings = {
 
     "蒼": {
       overviewFeatured: true,
+      favoriteTrackTitle: "Imperial Girl (帝国少女)",
+      favorite: true,
       notes: "One of my most favorite albums of all time, and probably my most prized album within my collection, personally (even though I bought it for $20 lol). Genuinely a 10/10 Utaite album, specifically the limited edition version, which has a few extra cover songs.\n\nFavorite tracks:'チョコレートタウン' and '帝国少女' above all, but there's practically no skips in this entire EP.\n\n"
     },
 

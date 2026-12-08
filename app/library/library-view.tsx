@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type DragEven
 import { focusGridButton } from "./keyboard-navigation";
 import { LibraryOverview, type LibraryOverviewData } from "./library-overview";
 import { ArtistView } from "./artist-view";
+import { FavoriteMark } from "./favorite-mark";
 import styles from "./library.module.css";
 
 export type Track = {
@@ -26,6 +27,7 @@ export type Album = {
   catalogNumbers?: string[];
   notes?: string;
   overviewFeatured?: boolean;
+  favorite: boolean;
   trackCount: number;
   totalListens: number;
   coverSrc?: string;
@@ -136,12 +138,32 @@ function PagesIcon() {
   );
 }
 
-function AlbumIcon() {
+function ArtistIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
-      <circle cx="8" cy="8" r="6.2" fill="#e8edf4" stroke="#6f91ae" />
-      <circle cx="8" cy="8" r="3.6" stroke="#aac6de" />
-      <circle cx="8" cy="8" r="1.1" fill="#70a4ce" />
+      <circle cx="8" cy="4.7" r="2.3" fill="#a9cee5" stroke="#557f9f" strokeWidth=".8" />
+      <path d="M3.2 13.2c.2-2.6 1.9-4.3 4.8-4.3s4.6 1.7 4.8 4.3c-2.6 1.3-7 1.3-9.6 0Z" fill="#75a9cc" stroke="#557f9f" strokeWidth=".8" />
+      <path d="M4.6 11.6c.7-1 1.8-1.5 3.4-1.5" stroke="#d9edf8" strokeWidth=".7" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function AlbumIcon({ favorite = false }: { favorite?: boolean }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
+      {favorite ? (
+        <path d="M8 1.35 10.1 5.65l4.75.69-3.43 3.34.81 4.72L8 12.17 3.77 14.4l.81-4.72-3.43-3.34 4.75-.69Z" fill="#9bc7e3" stroke="#557f9f" strokeWidth=".9" strokeLinejoin="round" />
+      ) : (
+        <>
+          <circle cx="8" cy="8" r="6.2" fill="#e4edf5" stroke="#6f91ae" strokeWidth=".9" />
+          <path d="M8 8 11.8 3.1a6.2 6.2 0 0 1 2.3 6.9Z" fill="#b4d8ed" />
+          <path d="M8 8 3.7 3.5A6.2 6.2 0 0 1 7.5 1.8Z" fill="#faffff" />
+          <circle cx="8" cy="8" r="4.1" stroke="#bfd2e1" strokeWidth=".7" />
+          <circle cx="8" cy="8" r="2.8" stroke="#9ebbd1" strokeWidth=".7" />
+          <circle cx="8" cy="8" r="1.35" fill="#f7fbff" stroke="#628dad" strokeWidth=".8" />
+          <circle cx="8" cy="8" r=".35" fill="#719dbd" />
+        </>
+      )}
     </svg>
   );
 }
@@ -856,7 +878,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
               if (event.key === "ArrowDown" && artistsExpanded && artistGroups.length) { event.preventDefault(); artistTreeRef.current?.querySelector("button")?.focus(); }
             }} type="button">
               <span className={artistsExpanded ? styles.chevronOpen : styles.chevron} aria-hidden="true" />
-              <span className={styles.treeIcon}><AlbumIcon /></span><span className={styles.treeLabel}>Artist</span>
+              <span className={styles.treeIcon}><ArtistIcon /></span><span className={styles.treeLabel}>Artist</span>
             </button>
             {artistsExpanded && <div className={styles.branchItems} id="library-artist-tree" ref={artistTreeRef}>
               {artistGroups.map((artist, index) => <button
@@ -867,7 +889,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                 onKeyDown={(event) => keyboardNavigateArtist(event, index)}
                 title={artist.name}
                 type="button"
-              ><span className={styles.treeIcon}><AlbumIcon /></span><span className={styles.treeLabel}>{artist.name}</span></button>)}
+              ><span className={styles.treeIcon}><ArtistIcon /></span><span className={styles.treeLabel}>{artist.name}</span></button>)}
             </div>}
             <button aria-controls="library-album-tree" aria-expanded={albumsExpanded} className={`${styles.treeBranch} ${libraryPage === "collection" && !selected ? styles.treeSelected : ""}`} onClick={() => {
               if (libraryPage === "collection" && !selected) setAlbumsExpanded((value) => !value);
@@ -891,7 +913,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                   title={album.album}
                   type="button"
                 >
-                  <span className={styles.treeIcon}><AlbumIcon /></span>
+                  <span className={styles.treeIcon}><AlbumIcon favorite={album.favorite} /></span>
                   <span className={styles.treeLabel}>{album.album}</span>
                 </button>
               ))}
@@ -984,7 +1006,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                     const naturalNumbers = new Map([...album.tracks].sort(naturalTrackOrder).map((track, index) => [track, index + 1]));
                     const selectedAlbumTrack = selectedTrack && album.tracks.includes(selectedTrack) ? selectedTrack : null;
                     return <div className={`${styles.detailAlbumGroup} ${selected ? styles.singleDetailAlbumGroup : ""}`} key={album.album}>
-                      <div className={styles.groupTitle}><span>{album.album}</span></div>
+                      <div className={styles.groupTitle}><span>{album.album}</span>{album.favorite && <FavoriteMark />}</div>
                       <div className={styles.trackGrid} style={!selected ? { minHeight: 140 } : undefined}>
                         <div className={styles.albumCell}>
                           <div className={styles.albumIdentity}>
@@ -1040,7 +1062,7 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                     unoptimized
                   />
                   <div className={styles.mobileAlbumText}>
-                    <strong>{selected.album}</strong>
+                    <span className={styles.mobileFavoriteTitle}><strong>{selected.album}</strong>{selected.favorite && <FavoriteMark />}</span>
                     <span>{selected.artist}</span>
                     <CatalogNumbers numbers={selected.catalogNumbers} />
                     <span className={styles.mobileAlbumMuted}>
@@ -1145,7 +1167,9 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                       <span className={styles.albumInfo}>
                         {listColumnOrder.map((id) => {
                           const value = id === "album" ? album.album : id === "artist" ? album.artist : id === "count" ? `${album.trackCount} songs` : `${album.totalListens} listens`;
-                          return <span className={id === "album" ? styles.albumName : styles.albumMuted} key={id} title={value}>{value}</span>;
+                          return id === "album"
+                            ? <span className={styles.favoriteTitle} key={id} title={value}><span className={styles.albumName}>{value}</span>{album.favorite && <FavoriteMark />}</span>
+                            : <span className={styles.albumMuted} key={id} title={value}>{value}</span>;
                         })}
                       </span>
                     </button>
@@ -1162,7 +1186,9 @@ export default function LibraryView({ albums, overview }: { albums: Album[]; ove
                           <button className={styles.albumListRow} key={album.album} onClick={() => selectAlbum(album, true)} onKeyDown={focusGridButton} type="button">
                             {listColumnOrder.map((id) => {
                               const value = id === "album" ? album.album : id === "artist" ? album.artist : id === "count" ? album.trackCount : album.totalListens;
-                              return <span key={id} title={typeof value === "string" ? value : undefined}>{value}</span>;
+                              return id === "album"
+                                ? <span className={styles.favoriteTitle} key={id} title={album.album}><span className={styles.albumName}>{value}</span>{album.favorite && <FavoriteMark />}</span>
+                                : <span key={id} title={typeof value === "string" ? value : undefined}>{value}</span>;
                             })}
                           </button>
                         ))}

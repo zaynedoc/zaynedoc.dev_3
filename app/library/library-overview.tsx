@@ -5,6 +5,7 @@ import { useState } from "react";
 import { ProjectCarousel } from "../components/project-carousel";
 import { libraryPhotos } from "../data/library-photos";
 import { focusGridButton } from "./keyboard-navigation";
+import { FavoriteMark } from "./favorite-mark";
 import styles from "./library.module.css";
 
 type AlbumPreview = {
@@ -12,6 +13,7 @@ type AlbumPreview = {
   artist: string;
   coverSrc?: string;
   totalListens: number;
+  favorite: boolean;
 };
 
 type RankingMetric = "listens" | "listeningSeconds";
@@ -142,7 +144,7 @@ export function LibraryOverview({
             {firstAlbums.map((album) => (
               <button className={styles.previewAlbum} key={album.album} onClick={() => onOpenAlbum(album.album)} onKeyDown={focusGridButton} type="button">
                 <Image alt="" height={110} src={album.coverSrc ?? "/images/albums/wmp_empty.png"} unoptimized width={110} />
-                <span className={styles.previewTitle}>{album.album}</span>
+                <span className={styles.favoriteTitle}><span className={styles.previewTitle}>{album.album}</span>{album.favorite && <FavoriteMark />}</span>
                 <span className={styles.previewArtist}>{album.artist}</span>
               </button>
             ))}

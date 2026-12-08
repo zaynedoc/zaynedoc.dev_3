@@ -81,36 +81,7 @@ export default function MePage() {
             <header className="accent-section">
               <h1 id="albums-heading">Collecting CD Albums</h1>
               <div className="accent-section__body">
-                <p>A recent hobby I picked up was collecting CDs.</p>
-                <p>
-                  My collection’s most common genre is J-pop/rock,
-                  <br className="responsive-copy-break" />{" "}
-                  and most of my albums are made by Utaite “Eve.”
-                </p>
-                <p>
-                  A resultant of this recent hobby of mine was the
-                  <br className="responsive-copy-break" />{" "}
-                  “Windows Media Player Legacy (WMPL) {" "}
-                  <a
-                    className="accent-section__inline-link"
-                    href={wmplWrapUrl}
-                    rel="noopener noreferrer"
-                    target="_blank"
-                  >
-                    Wrap
-                  </a>”
-                  <br className="responsive-copy-break" />{" "}
-                  project, allowing me to track logistics of my
-                  <br className="responsive-copy-break" />{" "}
-                  most listened to CD albums!
-                </p>
-                <p>
-                  The data presented  below is tied to actual
-                  <br className="responsive-copy-break" />{" "}
-                  metadata stored on my WMPL instance. I ran a
-                  <br className="responsive-copy-break" />{" "}
-                  Python script that updates the stats periodically.
-                </p>
+                <p>Here's a snippet of my CD album collection:</p>
               </div>
             </header>
 

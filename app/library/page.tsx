@@ -51,6 +51,7 @@ export default function LibraryPage() {
       ...album,
       notes: settings?.notes?.trim() ? settings.notes : undefined,
       overviewFeatured: settings?.overviewFeatured === true,
+      favorite: settings?.favorite === true,
     };
   });
 
