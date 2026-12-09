@@ -239,6 +239,59 @@ export const projects: TimelineItem[] = [
 // Replace details.thumbnail.src/alt for static previews, carousel.slides for
 // slideshows, or videoSrc for demos. Display priority: carousel, video, thumbnail.
 export const pages: TimelineItem[] = [
+    {
+    title: "Portfolio v2",
+    details: {
+      carousel: {
+        intervalMs: 4000,
+        label: "Portfolio v2 screenshots",
+        slides: [
+          {
+            alt: "Portfolio v2 landing page with lavender artwork and oversized name lettering",
+            src: "/images/projects/portfolio-v2/landing.png",
+          },
+          {
+            alt: "Portfolio v2 work page with experience and project sections",
+            src: "/images/projects/portfolio-v2/work.png",
+          },
+          {
+            alt: "Portfolio v2 about page with personal interests and music sections",
+            src: "/images/projects/portfolio-v2/about.png",
+          },
+        ],
+      },
+      description:
+        "The first iteration of my portfolio to be designed with Figma. Although it was my favorite design of all iterations, the Next.js implementation was poorly executed and very unoptimized.",
+    },
+    roles: [
+      {
+        label: "August 2026",
+        detail: "Next.js, React, TypeScript, CSS Modules, Three.js",
+      },
+    ],
+    url: "/works/portfolio-v2",
+    urlExternal: false,
+  },
+  {
+    title: "WMPL Library",
+    details: {
+      description:
+        "My physical music collection, with album and track listings, favorites, and listening counts from Windows Media Player Legacy.",
+      // Placeholder preview reusing a collection photo; swap for a page screenshot.
+      thumbnail: {
+        alt: "CD collection displayed on a shelf beside a Gengar plush",
+        src: "/images/library-og.png",
+      },
+    },
+    roles: [
+      {
+        label: "My music collection & listening history",
+        detail: "Next.js, TypeScript, WMPL Wrap",
+      },
+    ],
+    url: "/library",
+    urlExternal: false,
+  },
   {
     title: "1118",
     details: {
@@ -273,59 +326,6 @@ export const pages: TimelineItem[] = [
       },
     ],
     url: "/works/portfolio-v2/szg",
-    urlExternal: false,
-  },
-  {
-    title: "Library",
-    details: {
-      description:
-        "My physical music collection, with album and track listings, favorites, and listening counts from Windows Media Player Legacy.",
-      // Placeholder preview reusing a collection photo; swap for a page screenshot.
-      thumbnail: {
-        alt: "CD collection displayed on a shelf beside a Gengar plush",
-        src: "/images/library-og.png",
-      },
-    },
-    roles: [
-      {
-        label: "My music collection & listening history",
-        detail: "Next.js, TypeScript, WMPL Wrap",
-      },
-    ],
-    url: "/library",
-    urlExternal: false,
-  },
-  {
-    title: "Portfolio v2",
-    details: {
-      carousel: {
-        intervalMs: 4000,
-        label: "Portfolio v2 screenshots",
-        slides: [
-          {
-            alt: "Portfolio v2 landing page with lavender artwork and oversized name lettering",
-            src: "/images/projects/portfolio-v2/landing.png",
-          },
-          {
-            alt: "Portfolio v2 work page with experience and project sections",
-            src: "/images/projects/portfolio-v2/work.png",
-          },
-          {
-            alt: "Portfolio v2 about page with personal interests and music sections",
-            src: "/images/projects/portfolio-v2/about.png",
-          },
-        ],
-      },
-      description:
-        "The first iteration of my portfolio to be designed with Figma. Although it was my favorite design of all iterations, the Next.js implementation was poorly executed and very unoptimized.",
-    },
-    roles: [
-      {
-        label: "August 2026",
-        detail: "Next.js, React, TypeScript, CSS Modules, Three.js",
-      },
-    ],
-    url: "/works/portfolio-v2",
     urlExternal: false,
   },
 ];

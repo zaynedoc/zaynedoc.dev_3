@@ -24,7 +24,7 @@ export default function WorksPage() {
           <section className="timeline-section" id="pages" aria-labelledby="pages-heading">
             <header className="content-section-heading">
               <h2 id="pages-heading">Pages</h2>
-              <p>Legacy or hidden pages from around my website<br />Be weary of mobile compatability issues on some pages</p>
+              <p>Legacy or hidden pages from around my website<br />Be aware of mobile compatability issues on some pages</p>
             </header>
             <WorkTimeline headingLevel={3} initiallyExpanded items={pages} projects />
           </section>
